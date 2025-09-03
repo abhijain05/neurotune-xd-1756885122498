@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebDynpro xmlns="http://www.sap.com/wd/webdynpro">
+  <View name="CustomerRegistrationView">
+    <Title>Customer Registration</Title>
+    <FormContainer id="formContainer">
+      <FormElement id="firstNameElement">
+        <Label text="First Name" />
+        <InputField id="firstNameField" value="{/firstName}" />
+      </FormElement>
+      <FormElement id="lastNameElement">
+        <Label text="Last Name" />
+        <InputField id="lastNameField" value="{/lastName}" />
+      </FormElement>
+      <FormElement id="emailElement">
+        <Label text="Email" />
+        <InputField id="emailField" value="{/email}" required="true" />
+      </FormElement>
+      <FormElement id="phoneElement">
+        <Label text="Phone Number" />
+        <InputField id="phoneField" value="{/phoneNumber}" />
+      </FormElement>
+      <FormElement id="companyElement">
+        <Label text="Company Name" />
+        <InputField id="companyField" value="{/companyName}" />
+      </FormElement>
+      <FormElement id="jobTitleElement">
+        <Label text="Job Title" />
+        <InputField id="jobTitleField" value="{/jobTitle}" />
+      </FormElement>
+      <FormElement id="addressElement">
+        <Label text="Address" />
+        <InputField id="addressField" value="{/address}" />
+      </FormElement>
+      <FormElement id="termsElement">
+        <Label text="Terms and Conditions" />
+        <InputField id="termsField" value="{/terms}" type="checkbox" />
+      </FormElement>
+      <FormElement id="submitButtonElement">
+        <Button id="submitButton" text="Submit" press="onSubmit" />
+      </FormElement>
+      <MessageArea id="messageArea"/>
+    </FormContainer>
+  </View>
+  <Controller name="CustomerRegistrationViewController">
+    <method name="onSubmit">
+      <!-- Method Implementation -->
+      <![CDATA[
+        //Check if email is valid.  This is a placeholder and needs proper email validation.
+        if (!wdContext.nodeCustomer.currentCustomerElement().getEmail().matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$")) {
+          wdComponentAPI.getMessageManager().reportSuccess("Invalid Email Address");
+          return;
+        }
+
+        //Check Terms and Conditions
+        if(!wdContext.nodeCustomer.currentCustomerElement().getTerms()){
+          wdComponentAPI.getMessageManager().reportSuccess("Please accept Terms and Conditions");
+          return;
+        }
+
+
+        //Save Customer Data (replace with actual saving logic)
+        wdComponentAPI.getMessageManager().reportSuccess("Customer Registered Successfully!");
+        wdContext.nodeCustomer.bind(null); // Clear form data after submission
+      ]]>
+    </method>
+    <method name="wdDoInit">
+        <![CDATA[
+          wdContext.nodeCustomer.createCustomerElement(); //Create new customer element.
+          //Populate test data.  Remove this line in production.
+          wdContext.nodeCustomer.currentCustomerElement().setFirstName("Test");
+          wdContext.nodeCustomer.currentCustomerElement().setLastName("User");
+          wdContext.nodeCustomer.currentCustomerElement().setEmail("test@example.com");
+          wdContext.nodeCustomer.currentCustomerElement().setPhoneNumber("1234567890");
+          wdContext.nodeCustomer.currentCustomerElement().setCompanyName("Test Company");
+          wdContext.nodeCustomer.currentCustomerElement().setJobTitle("Tester");
+          wdContext.nodeCustomer.currentCustomerElement().setAddress("123 Main St");
+          wdContext.nodeCustomer.currentCustomerElement().setTerms(false);
+
+
+        ]]>
+    </method>
+
+  </Controller>
+</WebDynpro>
