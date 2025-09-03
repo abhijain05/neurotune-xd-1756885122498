@@ -1,0 +1,104 @@
+{
+  "customers": [
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com",
+      "phoneNumber": "123-456-7890",
+      "companyName": "Acme Corp",
+      "jobTitle": "Software Engineer",
+      "address": "123 Main St, Anytown",
+      "terms": true
+    },
+    {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane.smith@example.com",
+      "phoneNumber": "987-654-3210",
+      "companyName": "Beta Inc",
+      "jobTitle": "Project Manager",
+      "address": "456 Oak Ave, Anytown",
+      "terms": false
+    },
+    {
+      "firstName": "Robert",
+      "lastName": "Jones",
+      "email": "robert.jones@example.com",
+      "phoneNumber": "555-123-4567",
+      "companyName": "Gamma Ltd",
+      "jobTitle": "Data Scientist",
+      "address": "789 Pine Ln, Anytown",
+      "terms": true
+    },
+    {
+      "firstName": "Emily",
+      "lastName": "Brown",
+      "email": "emily.brown@example.com",
+      "phoneNumber": "111-222-3333",
+      "companyName": "Delta Co",
+      "jobTitle": "UX Designer",
+      "address": "101 Elm Rd, Anytown",
+      "terms": false
+    },
+    {
+      "firstName": "Michael",
+      "lastName": "Davis",
+      "email": "michael.davis@example.com",
+      "phoneNumber": "444-555-6666",
+      "companyName": "Epsilon Group",
+      "jobTitle": "Sales Manager",
+      "address": "222 Maple Dr, Anytown",
+      "terms": true
+    },
+    {
+      "firstName": "Jessica",
+      "lastName": "Wilson",
+      "email": "jessica.wilson@example.com",
+      "phoneNumber": "777-888-9999",
+      "companyName": "Zeta Systems",
+      "jobTitle": "Marketing Specialist",
+      "address": "333 Birch Ct, Anytown",
+      "terms": false
+    },
+    {
+      "firstName": "David",
+      "lastName": "Garcia",
+      "email": "david.garcia@example.com",
+      "phoneNumber": "123-789-4560",
+      "companyName": "Eta Solutions",
+      "jobTitle": "Financial Analyst",
+      "address": "444 Cedar St, Anytown",
+      "terms": true
+    },
+    {
+      "firstName": "Ashley",
+      "lastName": "Rodriguez",
+      "email": "ashley.rodriguez@example.com",
+      "phoneNumber": "987-321-6540",
+      "companyName": "Theta Services",
+      "jobTitle": "Human Resources Manager",
+      "address": "555 Walnut Ave, Anytown",
+      "terms": false
+    },
+    {
+      "firstName": "Christopher",
+      "lastName": "Williams",
+      "email": "christopher.williams@example.com",
+      "phoneNumber": "555-678-1234",
+      "companyName": "Iota Innovations",
+      "jobTitle": "Technical Lead",
+      "address": "666 Pinecrest Rd, Anytown",
+      "terms": true
+    },
+    {
+      "firstName": "Brittany",
+      "lastName": "Martinez",
+      "email": "brittany.martinez@example.com",
+      "phoneNumber": "111-444-7777",
+      "companyName": "Kappa Enterprises",
+      "jobTitle": "Customer Support Specialist",
+      "address": "777 Hilltop Dr, Anytown",
+      "terms": false
+    }
+  ]
+}
